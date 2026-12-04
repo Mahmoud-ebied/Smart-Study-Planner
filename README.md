@@ -17,7 +17,9 @@ A beginner-friendly web project that applies the **Fractional Knapsack Greedy Al
 4. Enter available hours and click **احسب أفضل توزيع**.
 
 No installation, server, or external library is required.
+## Live Demo
 
+[Click here to open Smart Study Planner](https://mahmoud-ebied.github.io/Smart-Study-Planner/)
 ## Algorithm
 For each subject:
 
